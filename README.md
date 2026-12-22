@@ -2,6 +2,7 @@
 
 Engineering student at **Centrale Nantes** (France), doing a double degree with **Imperial Business School** (London).
 I like building robots and testing them until they work.
+https://www.linkedin.com/in/margot-chevreuil/ 
 
 ## Projects
 
