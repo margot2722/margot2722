@@ -16,6 +16,12 @@ I built it from scratch and tested it in a pool.
 Reality Check hackathon, London 2026. A robot arm that follows written instructions, with an AI model trained on
 [3,067 simulated attempts](https://huggingface.co/datasets/mc2722/rc-sim-all-v3).
 
+### [Gentle touch](https://github.com/margot2722/gentle-touch)
+A simulated robot arm that slides a probe on soft skin and keeps the same force, even when the patient breathes.
+A first step towards robotic ultrasound. Built with help from AI.
+
+<img src="https://raw.githubusercontent.com/margot2722/gentle-touch/main/demo.gif" width="600" alt="Left: the robot follows its plan. Right: it feels the force and corrects.">
+
 ### [Robot sorter](https://github.com/margot2722/robot-sorter)
 A simulated robot arm that sorts cubes by colour and corrects itself while it moves. Built with help from AI.
 
